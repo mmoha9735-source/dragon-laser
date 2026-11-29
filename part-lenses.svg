@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="lensBg" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#ff5a00" stop-opacity="0.2"/>
+      <stop offset="70%" stop-color="#121216" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="goldLens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffd166"/>
+      <stop offset="50%" stop-color="#ff9f1c"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="mirrorGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f4f4f5"/>
+      <stop offset="50%" stop-color="#a1a1aa"/>
+      <stop offset="100%" stop-color="#3f3f46"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#lensBg)"/>
+  <!-- Surface Grid -->
+  <path d="M0 390 L800 390" stroke="#27272a" stroke-width="2"/>
+  <!-- ZnSe Focus Lens 1 -->
+  <ellipse cx="280" cy="295" rx="95" ry="28" fill="#000" opacity="0.5"/>
+  <ellipse cx="280" cy="272" rx="90" ry="38" fill="#92400e" stroke="#f59e0b" stroke-width="2"/>
+  <ellipse cx="280" cy="256" rx="90" ry="38" fill="url(#goldLens)" stroke="#fde68a" stroke-width="2"/>
+  <ellipse cx="255" cy="245" rx="34" ry="12" fill="#fff" opacity="0.3"/>
+  <!-- Silicon Mirror -->
+  <ellipse cx="520" cy="295" rx="100" ry="28" fill="#000" opacity="0.5"/>
+  <ellipse cx="520" cy="268" rx="94" ry="40" fill="#27272a" stroke="#71717a" stroke-width="2"/>
+  <ellipse cx="520" cy="250" rx="94" ry="40" fill="url(#mirrorGrad)" stroke="#ff8000" stroke-width="2"/>
+  <ellipse cx="495" cy="238" rx="40" ry="13" fill="#fff" opacity="0.35"/>
+  <!-- Laser Beam Reflection -->
+  <line x1="160" y1="100" x2="520" y2="250" stroke="#ff5a00" stroke-width="3" opacity="0.8"/>
+  <line x1="520" y1="250" x2="280" y2="256" stroke="#ff8000" stroke-width="3" opacity="0.85"/>
+  <circle cx="520" cy="250" r="8" fill="#ff9900"/>
+  <circle cx="280" cy="256" r="8" fill="#ff9900"/>
+  <text x="400" y="72" text-anchor="middle" fill="#a1a1aa" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="4">ZNSE LENSES &amp; SI MIRRORS</text>
+</svg>

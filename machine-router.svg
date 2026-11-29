@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#ff5a00" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#141418" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="1"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3f3f46"/>
+      <stop offset="50%" stop-color="#27272a"/>
+      <stop offset="100%" stop-color="#18181b"/>
+    </linearGradient>
+    <linearGradient id="orangeBeam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff9900"/>
+      <stop offset="100%" stop-color="#ff3d00"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgGlow)"/>
+  <!-- Floor shadow -->
+  <ellipse cx="400" cy="415" rx="280" ry="26" fill="#000" opacity="0.65"/>
+  <!-- CNC Router Base Frame -->
+  <polygon points="150,320 650,320 690,385 110,385" fill="url(#metal)" stroke="#52525b" stroke-width="2"/>
+  <rect x="145" y="385" width="32" height="28" rx="4" fill="#18181b" stroke="#3f3f46"/>
+  <rect x="623" y="385" width="32" height="28" rx="4" fill="#18181b" stroke="#3f3f46"/>
+  <!-- T-Slot Workbed -->
+  <polygon points="175,326 625,326 655,368 145,368" fill="#111115" stroke="#3f3f46" stroke-width="1.5"/>
+  <line x1="168" y1="338" x2="632" y2="338" stroke="#27272a" stroke-width="3"/>
+  <line x1="160" y1="350" x2="640" y2="350" stroke="#27272a" stroke-width="3"/>
+  <line x1="152" y1="360" x2="648" y2="360" stroke="#27272a" stroke-width="3"/>
+  <!-- Gantry Uprights -->
+  <path d="M190,320 L215,175 L255,175 L240,320 Z" fill="url(#metal)" stroke="#52525b" stroke-width="2"/>
+  <path d="M610,320 L585,175 L545,175 L560,320 Z" fill="url(#metal)" stroke="#52525b" stroke-width="2"/>
+  <!-- Gantry Beam -->
+  <rect x="200" y="160" width="400" height="52" rx="6" fill="#1f1f25" stroke="#52525b" stroke-width="2"/>
+  <rect x="205" y="176" width="390" height="5" fill="#ff5a00"/>
+  <!-- Spindle Carriage & Motor -->
+  <rect x="362" y="138" width="76" height="96" rx="8" fill="#27272a" stroke="#71717a" stroke-width="2"/>
+  <rect x="380" y="112" width="40" height="142" rx="6" fill="url(#metal)" stroke="#a1a1aa" stroke-width="1.5"/>
+  <rect x="388" y="254" width="24" height="24" rx="3" fill="#52525b"/>
+  <!-- Router Bit & Sparks -->
+  <polygon points="397,278 403,278 400,326" fill="#e4e4e7"/>
+  <circle cx="400" cy="336" r="14" fill="#ff5a00" opacity="0.4"/>
+  <circle cx="400" cy="336" r="5" fill="#ffb703"/>
+  <line x1="400" y1="336" x2="375" y2="322" stroke="#ff8000" stroke-width="2"/>
+  <line x1="400" y1="336" x2="428" y2="320" stroke="#ff8000" stroke-width="2"/>
+  <line x1="400" y1="336" x2="418" y2="348" stroke="#ff5a00" stroke-width="2"/>
+  <!-- Accent Label -->
+  <text x="400" y="72" text-anchor="middle" fill="#a1a1aa" font-family="sans-serif" font-size="18" font-weight="700" letter-spacing="4">CNC ROUTER 60×90 CM</text>
+</svg>
